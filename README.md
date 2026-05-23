@@ -15,7 +15,7 @@
   <a href="https://www.fiverr.com/easin_dev" target="_blank">
     <img src="https://img.shields.io/badge/Fiverr-00B22D?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
   </a>
-  <a href="https://www.linkedin.com/in/easinarafatwebdev" target="_blank">
+  <a href="https://www.linkedin.com/in/easin-arafat-developer/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://wa.me/8801645650504" target="_blank">
