@@ -106,9 +106,12 @@ I'm **Easin Arafat**, a passionate **Full-Stack Web Developer** and the **Founde
 
 *Below are some of my top open-source projects and products:*
 
-* 🚙 **[Car Bazar Web](https://github.com/EasinArafatDeveloper/Car-bazar-web)** — A premium automotive trading web application with smooth filters, virtual cart, dynamic dashboard, and full-stack integration.
-* 📚 **[Learn Loom Pro](https://github.com/EasinArafatDeveloper/Learn-Loom-pro-web)** — An interactive educational/learning platform empowering instructors and students with dynamic course and resource management.
-* 🤝 **[Food Sharing Web](https://github.com/EasinArafatDeveloper/Food-sharing-web)** — A community-driven web platform designed for food sharing and collaboration, streamlining surplus food listings and secure local coordination.
+* 🌾 **[Amar Organic Shop](https://github.com/EasinArafatDeveloper/amar-organic.shop.com)** — An e-commerce platform for organic food and products, featuring dynamic cart management, smooth checkout integration, and an intuitive user interface.
+* 📸 **[Passport Photo Size App](https://github.com/EasinArafatDeveloper/passport-photo-size-app)** — A specialized utility tool designed to convert and resize images into perfect official passport photo dimensions with high precision.
+* 📰 **[The Reform Times News Portal](https://github.com/EasinArafatDeveloper/The-Reform-Times-news-portal)** — A modern, high-performance news portal featuring real-time updates, categories, advanced reading UI, and seamless content publishing.
+* 🏫 **[University Club Website](https://github.com/EasinArafatDeveloper/university-club-website)** — A leadership & community platform for university clubs, managing student activities, dynamic events scheduling, and leadership workflow.
+* 🎓 **[University of Scholars Website](https://github.com/EasinArafatDeveloper/university-of-scholars)** — A comprehensive educational website redesign, boosting user engagement, academic resource access, and responsive campus info dashboard.
+* 💼 **[Business Portfolio](https://github.com/EasinArafatDeveloper/business-portfolio)** — A clean, interactive portfolio application showcasing agency or corporate services, case studies, and business workflows to generate leads.
 
 ---
 
